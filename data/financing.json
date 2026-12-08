@@ -1,0 +1,6 @@
+{
+  "as_of": "2026-12-08",
+  "shares": 239026610,
+  "warrants": {"count": 26159199, "factor": 0.8, "floor": 1.75, "ceiling": 2.5},
+  "convertible": {"principal_sek": 14750000, "price": 0.33}
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "smoltek",
+  "name": "Smoltek Nanotech Holding",
+  "ticker": "SMOL",
+  "exchange": "NGM Growth Market",
+  "description": "Utvecklar kolnanoteknik för ultratunna kondensatorer och elektroder till PEM-elektrolysörer.",
+  "official": "https://www.smoltek.com/investors/sv/",
+  "quote_url": "https://www.tradingview.com/symbols/NGM-SMOL/",
+  "price_id": "smoltek-price",
+  "status_id": "smoltek-quote-status"
+}

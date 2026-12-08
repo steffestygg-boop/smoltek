@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103d38">
+<meta name="description" content="Oberoende investeraröversikt för Smoltek Nanotech Holding – aktien, senaste nyheter, milstolpar, finansiering och analytikernas värderingar.">
+<title>Smoltek Nanotech Holding · Mina Aktier</title>
+<link rel="stylesheet" href="./assets/modules.css">
+<link rel="stylesheet" href="./assets/overview.css">
+<script src="./assets/valuation.js" defer></script>
+<script src="./assets/milestones.js" defer></script>
+<script src="./assets/market.js" defer></script>
+<script src="./assets/navigation.js" defer></script>
+<script src="./assets/news.js" defer></script>
+<script src="./assets/week.js" defer></script>
+<style>.valuation-chart-panel svg{display:block;width:100%;height:auto}.valuation .valuation-chart-panel{background:#121f2b;border-radius:12px;padding:12px}.valuation-header,.valuation-legend{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.valuation-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.chart-table{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}.chart-tile{background:var(--wash);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:12px;text-align:left;cursor:pointer}.chart-tile small,.chart-tile strong{display:block;color:inherit}.chart-tile strong{font-size:1.4rem}.valuation-point{cursor:pointer}</style>
+<style>
+.finance-summary .finance-kpis,
+.finance-summary .finance-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 12px;
+}
+.finance-summary .finance-kpis { margin: 18px 0 24px; }
+.finance-summary .finance-kpis > div,
+.finance-summary .finance-study,
+.finance-summary .finance-notes > div {
+  padding: 14px 16px;
+  min-width: 0;
+  border: 1px solid currentColor;
+  border-color: color-mix(in srgb, currentColor 22%, transparent);
+  border-radius: 12px;
+}
+.finance-summary dt { font-weight: 600; }
+.finance-summary dd { margin: 6px 0 0; }
+.finance-summary dd strong { display: block; font-size: 1.4rem; line-height: 1.2; margin-bottom: 5px; }
+.finance-summary .finance-studies { display: grid; gap: 8px; margin: 0 0 16px; }
+.finance-summary .finance-study h4,
+.finance-summary .finance-notes h3 { margin: 0 0 6px; }
+.finance-summary .finance-study p,
+.finance-summary .finance-notes p { margin: 6px 0 0; }
+.finance-summary .finance-status { font-weight: 650; }
+.finance-summary .finance-sources { margin: 14px 0 0; font-size: 0.88em; }
+.finance-summary .finance-sources a { text-decoration: underline; text-underline-offset: .15em; }
+[data-surface="timeline"] .current-quarter-label {
+  margin: 0.75rem 0 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+[data-surface="timeline"] .timeline .axis span[aria-current="date"] {
+  background: #0b625a;
+  color: #fff;
+  border-radius: 0.35rem;
+  font-weight: 750;
+}
+</style>
+
+<style>
+[data-surface="timeline"] :is(.semi,[data-track="semi"]) { --track:#17604e; }
+[data-surface="timeline"] :is(.hydrogen,[data-track="hydrogen"]) { --track:#275d82; }
+.news-card summary { cursor:pointer; }
+.news-card summary h3 { display:inline; }
+.market-metric a { overflow-wrap:anywhere; }
+@media (min-width:701px) { .stock-overview .market-board { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+.to9-controls { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr)); gap:12px; }
+.to9-controls label { display:grid; gap:5px; }
+.to9-controls input { width:100%; max-width:15rem; color:inherit; background:var(--paper); border:1px solid var(--rule); border-radius:6px; padding:8px; }
+</style>
+</head>
+<body class="desk">
+<!-- portfolio:masthead -->
+<a class="desk-skip" href="#stock-heading">Till huvudinnehållet</a>
+<header class="desk-masthead" id="sidtopp">
+  <div class="desk-bar">
+    <a class="desk-wordmark" href="#sidtopp" aria-label="Mina Aktier, till sidans början"><span class="desk-mark" aria-hidden="true"><i></i><i></i><i></i></span>Mina Aktier</a>
+    <nav class="desk-companies" aria-label="Välj bolag"><a href="../isofol/">Isofol</a>
+<a href="../synact/">SynAct</a>
+<a href="../cereno/">Cereno</a>
+<a href="../smoltek/" aria-current="page">Smoltek</a></nav>
+    <a class="desk-company-site" href="https://www.smoltek.com/investors/sv/" target="_blank" rel="noopener noreferrer">Bolagets webbplats <span class="external-arrow" aria-hidden="true"></span></a>
+  </div>
+</header>
+<nav class="desk-nav" aria-label="Avsnitt på sidan">
+  <div class="desk-nav-inner">
+    <div class="desk-tabs"><a href="#news-heading">Senaste nyheterna</a>
+<a href="#stock-heading">Aktien</a>
+<a href="#weekly-heading">Senaste veckan</a>
+<a href="#milestones-heading">Milstolpar</a>
+<a href="#finance-heading">Finansiering</a>
+<a href="#to9-heading">Teckningsoption TO 9</a>
+<a href="#fin-title">Emissionsbarometern</a>
+<a href="#valuation-heading">Värdering</a></div>
+    <details class="desk-directory" id="avsnittsmeny">
+      <summary><span class="desk-menu-icon" aria-hidden="true"></span>Alla avsnitt</summary>
+      <div class="desk-directory-panel"><div class="desk-nav-group"><a href="#news-heading">Senaste nyheterna</a></div>
+<div class="desk-nav-group"><a href="#stock-heading">Aktien</a><ul><li><a href="#aktiedata">Aktiedata</a></li></ul></div>
+<div class="desk-nav-group"><a href="#weekly-heading">Senaste veckan</a><ul><li><a href="#weekly-history">Nyhetsarkiv per månad</a></li></ul></div>
+<div class="desk-nav-group"><a href="#milestones-heading">Milstolpar</a></div>
+<div class="desk-nav-group"><a href="#finance-heading">Finansiering</a><ul><li><a href="#convertible">Konvertibellånet</a></li></ul></div>
+<div class="desk-nav-group"><a href="#to9-heading">Teckningsoption TO 9</a><ul><li><a href="#to9-calc">Räkna på TO 9</a></li></ul></div>
+<div class="desk-nav-group"><a href="#fin-title">Emissionsbarometern</a><ul><li><a href="#riskfaktorer">Vad ökar risken?</a></li><li><a href="#riskdampare">Vad minskar risken?</a></li><li><a href="#partnergranskning">Industriella samarbeten</a></li><li><a href="#kombinerad">Samlad möjlig utspädning</a></li></ul></div>
+<div class="desk-nav-group"><a href="#valuation-heading">Värdering</a></div></div>
+    </details>
+    <button type="button" class="desk-theme" aria-pressed="false" hidden>Mörkt läge</button>
+  </div>
+</nav>
+<!-- /portfolio:masthead -->
+<main class="wrap desk-content">
+<section data-surface="paper" data-nav-label="Senaste nyheterna" aria-labelledby="news-heading">
+ <h2 class="section" id="news-heading">Senaste nyheterna</h2>
+ <p class="status" id="news-status" role="status">Hämtar nyheter …</p>
+ <div class="news" id="news"></div>
+ <noscript><a href="https://www.smoltek.com/investors/sv/">Bolagets pressmeddelanden</a></noscript>
+</section>
+<section class="stock-overview" data-surface="paper" data-nav-label="Aktien" aria-labelledby="stock-heading">
+<!-- portfolio:profile -->
+<div class="profile-banner">
+  <div class="profile-company">
+    <p class="profile-market"><span class="profile-ticker">SMOL</span><span>NGM Growth Market</span></p>
+    <h1 id="stock-heading" tabindex="-1">Smoltek Nanotech Holding</h1>
+    <p class="profile-description">Utvecklar kolnanoteknik för ultratunna kondensatorer och elektroder till PEM-elektrolysörer.</p>
+  </div>
+  <div class="profile-quote" aria-label="Senast tillgängliga börskurs för Smoltek Nanotech Holding">
+    <span class="profile-quote-label">Aktiekurs</span>
+    <strong class="profile-quote-number" id="smoltek-price">— <small>kr</small></strong>
+    <span class="profile-asof" id="smoltek-quote-status">Hämtar senast publicerade kurs …</span>
+    <a href="https://www.tradingview.com/symbols/NGM-SMOL/" rel="noopener noreferrer" target="_blank">Jämför på TradingView <span class="external-arrow" aria-hidden="true"></span></a>
+  </div>
+</div>
+<!-- /portfolio:profile -->
+<div class="market-board" id="aktiedata" data-nav-child="Aktiedata">
+ <div class="market-metric"><span class="metric-label">Antal aktier</span><strong id="shares">239 026 610</strong><a href="https://news.cision.com/se/smoltek-nanotech-holding-ab/r/ytterligare-konvertering-av-konvertibelt-lan-i-smoltek-genomford,c4425096">Bolagets besked · 18 nov 2026</a></div>
+ <div class="market-metric"><span class="metric-label">Börsvärde</span><strong id="market-cap">—</strong><small>Aktiekurs × senast verifierade antal aktier</small></div>
+ <div class="market-metric market-owners"><span class="metric-label">Aktieägare på plattformarna</span><div class="owner-pair">
+  <div><strong id="avanza-owners">—</strong><a href="https://www.borskollen.se/aktie/smoltek">Avanza · Börskollen</a></div>
+  <div><strong id="nordnet-owners">—</strong><a href="https://www.borskollen.se/aktie/smoltek">Nordnet · Börskollen</a></div>
+ </div><small id="owners-date"></small></div>
+ <div class="market-metric"><span class="metric-label">Rapporterad blankning</span><strong id="short-position">—</strong><a href="https://www.fi.se/sv/vara-register/fis-marknadsregister/blankning/register/">Finansinspektionens blankningsregister</a><small id="short-date"></small></div>
+</div>
+</section>
+<section class="weekly-overview" data-surface="paper" data-nav-label="Senaste veckan" aria-labelledby="weekly-heading">
+ <div class="weekly-head"><h2 id="weekly-heading">Senaste veckan</h2><p class="weekly-status" id="weekly-status" role="status">Hämtar nyheter …</p></div>
+ <div id="weekly-current"><p class="weekly-small">Veckans nyheter hämtas från veckoregistret.</p></div>
+ <details class="weekly-history" id="weekly-history" data-nav-child="Nyhetsarkiv per månad">
+  <summary>Tidigare nyheter per månad <span id="weekly-history-count"></span></summary>
+  <div id="weekly-history-inside"><p class="weekly-small">Hämtar arkivet …</p></div>
+ </details>
+ <p class="weekly-foot">Nyhetsperioden omfattar sju kalenderdagar. Kursutvecklingen jämför med stängningen fem handelsdagar tidigare. Källgranskade uppgifter är märkta i listan.</p>
+</section>
+
+<section data-surface="timeline" data-nav-label="Milstolpar" aria-labelledby="milestones-heading">
+<h2 class="section" id="milestones-heading">Milstolpar <span id="milestone-total" class="milestone-total"></span></h2>
+<p class="intro">Läs av tidpunkten på tidsaxeln. Öppna en milstolpe för detaljer och källor.</p>
+<div class="milestone-key" role="group" aria-label="Milstolparnas status"><span><i aria-hidden="true"></i>Levererad · grön, heldragen</span><span><i class="upcoming" aria-hidden="true"></i>Kommande · blå, streckad</span></div>
+<p class="status" id="research-status">Läser in källkontrollerad milstolpshistorik …</p>
+<div class="toolbar">
+  <div class="group"><span class="hint">PERIOD</span>
+    <button type="button" class="period active" data-period="relevant">Aktuellt</button>
+    <button type="button" class="period" data-period="all">Alla år</button>
+    <button type="button" class="period" data-period="done">Levererat</button>
+    <button type="button" class="period" data-period="future">Framåt</button>
+  </div>
+  <div class="group"><span class="hint">SPÅR</span>
+    <button type="button" data-track="all" class="active">Alla</button>
+    <button type="button" class="track active" data-track="semi">Semi</button>
+    <button type="button" class="track active" data-track="hydrogen">Hydrogen</button>
+    <button type="button" class="track active" data-track="company">Bolaget</button>
+    <button type="button" class="delay-toggle active" id="show-delays" aria-pressed="true">Förseningar: på</button>
+  </div>
+</div>
+<div class="timeline-overview"><span id="milestone-count">Laddar händelser …</span><span>Sidled för fler år <span aria-hidden="true">↔</span></span></div>
+<p class="current-quarter-label" id="current-quarter" hidden></p>
+<div class="timeline-scroll" id="timeline-scroll"><div class="timeline" id="timeline"><div class="axis-filler"></div><div class="axis" id="timeline-axis"></div></div></div>
+
+</section>
+
+<section class="finance-summary" data-surface="paper" data-nav-label="Finansiering" aria-labelledby="finance-heading">
+ <h2 id="finance-heading">Finansiering</h2>
+ <dl class="finance-kpis">
+  <div><dt>Rapporterad kassa</dt><dd><strong>45,6 Mkr</strong>30 september 2026</dd></div>
+  <div><dt>Operativt kassaflöde</dt><dd><strong>−15,4 Mkr</strong>Q3 2026. Januari–september: −11,0 Mkr.</dd></div>
+  <div><dt>Återstående konvertibellån</dt><dd><strong>14,75 Mkr</strong>Beräknat från rapportens 15 Mkr minus novemberkonverteringen på 0,25 Mkr.</dd></div>
+  <div><dt>Bolagets kassaflödesmål</dt><dd><strong>Slutet av 2027</strong>Målet är positivt kassaflöde mot slutet av året.</dd></div>
+ </dl>
+ <h3 id="convertible" data-nav-child="Konvertibellånet">Konvertibellånet</h3>
+ <p>Lånet löper till den 31 januari 2027 med 12 % årlig ränta. I november konverterades 250 000 kr till 757 575 nya aktier vid 0,33 kr per aktie. Det minskade skulden. Om hela det kvarvarande kapitalbeloppet konverteras till samma kurs motsvarar det cirka <strong id="convert-shares">44,7 miljoner</strong> nya aktier och <strong id="convert-dilution">15,8 %</strong> utspädning före TO 9, exklusive eventuell ränta. Belopp som kvarstår vid förfall behöver hanteras genom återbetalning eller en ny överenskommelse.</p>
+ <p class="finance-sources"><a href="https://www.smoltek.com/wp-content/uploads/2026/11/snh-q3-2026.pdf">Q3-rapporten</a> · <a href="https://news.cision.com/se/smoltek-nanotech-holding-ab/r/rattelse--smoltek-nanotech-holding-ab--publ--delarsrapport-q3-2026,c4420646">Q3-rättelsen</a> · <a href="https://news.cision.com/se/smoltek-nanotech-holding-ab/r/ytterligare-konvertering-av-konvertibelt-lan-i-smoltek-genomford,c4425096">Konverteringen den 18 november</a> · <a href="https://www.smoltek.com/wp-content/uploads/2025/07/konvertibellan-smoltek-nanotech-holding-2024-2027.pdf">Ursprungliga lånevillkor</a></p>
+</section>
+<section class="finance-summary" data-surface="paper" data-nav-label="Teckningsoption TO 9" aria-labelledby="to9-heading">
+ <h2 id="to9-heading">Teckningsoption TO 9</h2>
+ <p>26 159 199 optioner enligt Q3-rapporten. Varje option kan ge en ny aktie den 1–15 februari 2027. Teckningskursen är 80 % av den volymvägda kursen den 18–29 januari, med golv 1,75 kr och tak 2,50 kr enligt optionsvillkoren.</p>
+ <p id="to9-comparison">Kursjämförelse hämtas …</p>
+ <h3 id="to9-calc" data-nav-child="Räkna på TO 9">Räkna på TO 9</h3>
+ <p>Vid fullt nyttjande motsvarar villkoren <strong id="to9-range">45,8–65,4 Mkr brutto</strong> och <strong id="to9-full-dilution">9,9 %</strong> utspädning före ytterligare konverteringar. Välj ett scenario för att se hur utfallet förändras.</p>
+ <div class="to9-controls">
+  <label>Antagen volymvägd kurs (kr)<input type="number" id="to9-vwap" min="0.01" step="0.01" value="2.00"></label>
+  <label>Andel nyttjade optioner (%)<input type="number" id="to9-uptake" min="0" max="100" step="1" value="100"></label>
+ </div>
+ <dl class="finance-kpis" aria-live="polite">
+  <div><dt>Teckningskurs</dt><dd><strong id="to9-price">—</strong></dd></div>
+  <div><dt>Bruttolikvid</dt><dd><strong id="to9-gross">—</strong></dd></div>
+  <div><dt>Nya aktier</dt><dd><strong id="to9-shares">—</strong></dd></div>
+  <div><dt>Utspädning</dt><dd><strong id="to9-dilution">—</strong></dd></div>
+ </dl>
+ <p class="finance-sources"><a href="https://www.smoltek.com/wp-content/uploads/2026/11/teckningsoptioner-serie-to-9-bilaga-a-villkor-2026-11.pdf">Optionsvillkor, § 3</a> · <a href="https://www.smoltek.com/wp-content/uploads/2026/11/snh-q3-2026.pdf#page=11">Antal utestående optioner</a></p>
+</section>
+<section class="finance-summary" data-surface="paper" data-nav-label="Emissionsbarometern" aria-labelledby="fin-title">
+ <h2 id="fin-title">Emissionsbarometern</h2>
+ <p><strong>Förhöjd finansieringsrisk</strong> · kvalitativ bedömning, 8 december 2026.</p>
+ <div class="finance-notes">
+  <div><h3 id="riskfaktorer" data-nav-child="Vad ökar risken?">Vad ökar risken?</h3><p>Konvertibeln förfaller före TO 9-perioden. En aktiekurs under optionsgolvet gör det svårt att räkna med likvid från TO 9. Vid fortsatt negativt kassaflöde ökar beroendet av kundbetalningar eller ny finansiering.</p></div>
+  <div><h3 id="riskdampare" data-nav-child="Vad minskar risken?">Vad minskar risken?</h3><p>Q3-kassan inkluderar sommarens emissioner. Konvertering kan minska kontant återbetalning men späder ut ägandet. Bolaget har meddelat 6,6 Mkr i projektfinansiering från Vinnova och Energimyndigheten. Stöden avser specifika projekt och ingår inte i vår uppskattning av fritt tillgänglig kassa.</p></div>
+  <div><h3 id="partnergranskning" data-nav-child="Industriella samarbeten">Industriella samarbeten</h3><p>Hyworx testar tekniken på väg mot ett möjligt kommersiellt avtal. För Semi är leverans av inkapslade prover, kundkvalificering och ett betalt utvecklings- eller licensavtal olika steg. Läs nästa bolagsbesked för betalningsvillkor, finansiering av pilotproduktion och ansvar för uppskalning.</p></div>
+  <div><h3 id="kombinerad" data-nav-child="Samlad möjlig utspädning">Samlad möjlig utspädning</h3><p id="combined-dilution">—</p><p>Scenariot omfattar fullt utnyttjad TO 9 och konvertering av kvarvarande kapitalbelopp vid 0,33 kr, före ränta.</p></div>
+ </div>
+ <p class="finance-sources"><a href="https://www.smoltek.com/smoltek-has-received-sek-6-6-million-in-project-financing/24170/">Projektfinansieringen</a> · <a href="https://www.smoltek.com/wp-content/uploads/2026/11/snh-q3-2026.pdf">Q3-rapporten</a></p>
+</section>
+<section class="valuation" data-surface="paper" data-nav-label="Värdering" aria-labelledby="valuation-heading">
+ <div class="valuation-header"><div><h2 id="valuation-heading">Riktkurser och motiverade värden</h2><p class="intro">Klicka på punkten för analys och källa. Linjen visar det senast verifierade publicerade värdet fram till i dag.</p></div></div>
+ <div class="valuation-chart-panel"><svg id="valuation-chart" viewBox="0 0 1100 375" role="group" aria-label="Redeyes historiska basscenario i kronor per aktie"></svg></div>
+ <div class="chart-table" id="valuation-highlights"></div>
+ <p class="note">Redeyes uppdragsanalys den 6 november 2026 angav 1,70 kr per aktie i basscenariot. <a href="https://www.borsvarlden.com/finwire/CRF00FC9FE">Redeyes Q3-kommentar</a></p>
+</section>
+
+</main>
+<footer class="desk-footer"><p>Oberoende sammanställning · Mina Aktier</p><a class="back-top" href="#sidtopp">Till toppen ↑</a></footer>
+<div class="weekly-event-overlay" id="weekly-event-overlay" role="presentation" hidden>
+ <div class="weekly-event-dialog" role="dialog" aria-modal="true" aria-labelledby="weekly-event-title" aria-describedby="weekly-event-lead" tabindex="-1">
+  <button class="weekly-event-close" id="weekly-event-close" type="button" aria-label="Stäng veckans nyhet">×</button>
+  <p class="weekly-event-meta" id="weekly-event-meta"></p>
+  <h2 id="weekly-event-title"></h2>
+  <p id="weekly-event-lead" class="weekly-event-lead"></p>
+  <div id="weekly-event-facts" class="weekly-event-facts" hidden></div>
+  <div id="weekly-event-detail" class="weekly-event-detail" hidden></div>
+  <div id="weekly-event-importance" class="weekly-event-importance" hidden></div>
+  <div id="weekly-event-links" class="weekly-event-links"></div>
+ </div>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="dialog"><button id="close" aria-label="Stäng">×</button><div class="date" id="modal-date"></div><h2 id="modal-title"></h2><div id="modal-body" class="modal-body"></div><div id="modal-links"></div></div></div>
+</body>
+</html>

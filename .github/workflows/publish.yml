@@ -1,0 +1,79 @@
+name: Uppdatera och publicera Smoltek
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 7 * * *'
+    - cron: '0 8 * * *'
+    - cron: '5,25,45 7-17 * * 1-5'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: smoltek-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Avgör vilka uppgifter som ska uppdateras
+        id: schedule
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          python - <<'PY'
+          import datetime as dt
+          import os
+          from zoneinfo import ZoneInfo
+          event, cron = os.environ["EVENT"], os.environ["CRON"]
+          morning = dt.datetime.now(ZoneInfo("Europe/Stockholm")).replace(hour=9, minute=0)
+          daily = cron == f"0 {morning.astimezone(dt.timezone.utc).hour} * * *"
+          full = event == "workflow_dispatch" or daily
+          quote = full or bool(cron and cron.startswith("5,25,45 "))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print(f"full={str(full).lower()}", f"quote={str(quote).lower()}", sep="\n", file=out)
+              print(f"run={str(event != 'schedule' or quote).lower()}", file=out)
+          PY
+      - name: Uppdatera kurs, ägarantal, blankning och nyheter
+        if: steps.schedule.outputs.quote == 'true'
+        env:
+          FULL: ${{ steps.schedule.outputs.full }}
+        run: |
+          if [ "$FULL" = true ]; then
+            python scripts/update_market.py --full
+            if ! python scripts/update_news.py; then
+              echo "::warning::Nyhetskällorna gick inte att nå. Föregående nyheter publiceras."
+            fi
+          else
+            python scripts/update_market.py
+          fi
+          git add data/
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Uppdatera Smolteks källdata"
+            git pull --rebase
+            git push
+            echo "DEPLOY_DATA=true" >> "$GITHUB_ENV"
+          fi
+      - name: Bygg sidan
+        if: steps.schedule.outputs.run == 'true' && (github.event_name != 'schedule' || env.DEPLOY_DATA == 'true')
+        run: |
+          python scripts/render_layout.py --check
+          mkdir _site
+          cp index.html _site/
+          cp -r assets data _site/
+      - uses: actions/configure-pages@v5
+        if: steps.schedule.outputs.run == 'true' && (github.event_name != 'schedule' || env.DEPLOY_DATA == 'true')
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.schedule.outputs.run == 'true' && (github.event_name != 'schedule' || env.DEPLOY_DATA == 'true')
+      - uses: actions/deploy-pages@v4
+        if: steps.schedule.outputs.run == 'true' && (github.event_name != 'schedule' || env.DEPLOY_DATA == 'true')
+        id: deployment
