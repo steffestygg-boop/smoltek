@@ -94,7 +94,8 @@ def issuer_press_events(start, end, slug):
         results = []
         for batch in selected.values():
             releases = list(batch.values())
-            languages = [language(x["title"]) for x in releases]
+            languages = ["en" if re.search(r"'s |’s ", x["title"]) else language(x["title"])
+                         for x in releases]
             if len(releases) == 2 and "sv" in languages and languages.count("sv") == 1:
                 primary = releases[languages.index("sv")]
                 translated = releases[1 - languages.index("sv")]

@@ -35,7 +35,7 @@ jobs:
           event, cron = os.environ["EVENT"], os.environ["CRON"]
           morning = dt.datetime.now(ZoneInfo("Europe/Stockholm")).replace(hour=9, minute=0)
           daily = cron == f"0 {morning.astimezone(dt.timezone.utc).hour} * * *"
-          full = event == "workflow_dispatch" or daily
+          full = event in ("push", "workflow_dispatch") or daily
           quote = full or bool(cron and cron.startswith("5,25,45 "))
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
               print(f"full={str(full).lower()}", f"quote={str(quote).lower()}", sep="\n", file=out)

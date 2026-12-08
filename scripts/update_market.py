@@ -5,6 +5,7 @@ from html import unescape
 import json
 from pathlib import Path
 import re
+import subprocess
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -30,14 +31,27 @@ def history_prices(page):
     closes = re.findall(r'\{a:[\d.]+,c:([\d.]+),h:[\d.]+,l:[\d.]+,o:[\d.]+,t:"(\d{4}-\d{2}-\d{2})"', page)
     return {day: float(price) for price, day in closes if float(price) > 0}
 
+def load_history():
+    try:
+        page = get(HISTORY)
+    except OSError:
+        page = subprocess.run(
+            ["curl", "--fail", "--silent", "--show-error", "--location", "--max-time", "15", HISTORY],
+            check=True, capture_output=True, text=True, timeout=16,
+        ).stdout
+    closes = history_prices(page)
+    if not closes:
+        raise ValueError("Inga stängningskurser i källsvaret")
+    return closes
+
 def refresh_quote():
     path = DATA / "stock_quote.json"
     previous = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     today = dt.datetime.now(LOCAL_TZ).date().isoformat()
     closes = {}
     try:
-        closes = {day: price for day, price in history_prices(get(HISTORY)).items() if day <= today}
-    except (OSError, ValueError) as error:
+        closes = {day: price for day, price in load_history().items() if day <= today}
+    except (OSError, ValueError, subprocess.SubprocessError) as error:
         print("Kurshistorik:", error)
     quote = {}
     if closes:
