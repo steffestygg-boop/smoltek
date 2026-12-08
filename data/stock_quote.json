@@ -3,7 +3,7 @@
   "price_date": "2026-12-08",
   "quote_time": "2026-12-08T15:08:00+01:00",
   "source": "TradingView / NGM",
-  "source_url": "https://stockanalysis.com/quote/ngm/SMOL/history/",
   "baseline_date": "2026-12-01",
-  "baseline": 1.48
+  "baseline": 1.48,
+  "source_url": "https://stockanalysis.com/quote/ngm/SMOL/history/"
 }

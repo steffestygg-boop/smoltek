@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:30:00+01:00",
+  "updated_at": "2026-12-08T15:39:01+01:00",
   "pending_reviews": [],
   "items": [
     {
@@ -15,9 +15,24 @@
       "editorial_verified": true,
       "match_titles": [
         "smoltek nanotech holding ab smoltek shares can now also be traded on boerse stuttgart",
-        "smoltek nanotech holding ab smolteks aktier kan nu även handlas på boerse stuttgart"
+        "smoltek nanotech holding ab smolteks aktier kan nu även handlas på boerse stuttgart",
+        "smoltek shares can now also be traded on boerse stuttgart",
+        "smolteks aktier kan nu även handlas på boerse stuttgart"
       ],
-      "additional_source_url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smolteks-aktier-kan-nu-aven-handlas-pa-boerse-stuttgart-abdc2f82"
+      "sources": [
+        {
+          "url": "https://news.cision.com/se/smoltek-nanotech-holding-ab/r/smolteks-aktier-kan-nu-aven-handlas-pa-boerse-stuttgart,c4431983",
+          "title": "Smolteks aktier kan nu även handlas på Boerse Stuttgart",
+          "source": "Smoltek",
+          "language": "sv"
+        },
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smolteks-aktier-kan-nu-aven-handlas-pa-boerse-stuttgart-abdc2f82",
+          "title": "Smolteks aktier kan nu även handlas på Boerse Stuttgart",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
     },
     {
       "date": "2026-11-30",
@@ -31,10 +46,25 @@
       "published_at": "2026-11-30 11:55:50",
       "editorial_verified": true,
       "match_titles": [
+        "smoltek nanotech holding ab smoltek presenterar på redeye technology day tisdag 1 december",
         "smoltek nanotech holding ab smoltek to present at redeye technology day tuesday december 1",
-        "smoltek nanotech holding ab smoltek presenterar på redeye technology day tisdag 1 december"
+        "smoltek presenterar på redeye technology day tisdag 1 december",
+        "smoltek to present at redeye technology day tuesday december 1"
       ],
-      "additional_source_url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-presenterar-pa-redeye-technology-day-tisdag-1-december-e3830764"
+      "sources": [
+        {
+          "url": "https://news.cision.com/se/smoltek-nanotech-holding-ab/r/smoltek-presenterar-pa-redeye-technology-day--tisdag-1-december,c4430363",
+          "title": "Smoltek presenterar på Redeye Technology Day, tisdag 1 december",
+          "source": "Smoltek",
+          "language": "sv"
+        },
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-presenterar-pa-redeye-technology-day-tisdag-1-december-e3830764",
+          "title": "Smoltek presenterar på Redeye Technology Day, tisdag 1 december",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
     },
     {
       "date": "2026-11-25",
@@ -48,10 +78,25 @@
       "published_at": "2026-11-25 11:58:48",
       "editorial_verified": true,
       "match_titles": [
+        "smoltek erhåller 1 1 miljoner kronor i finansiering för projekt inom batteriteknik",
+        "smoltek nanotech holding ab smoltek erhåller 1 1 miljoner kronor i finansiering för projekt inom batteriteknik",
         "smoltek nanotech holding ab smoltek receives sek 1 1 million in funding for battery technology projects",
-        "smoltek nanotech holding ab smoltek erhåller 1 1 miljoner kronor i finansiering för projekt inom batteriteknik"
+        "smoltek receives sek 1 1 million in funding for battery technology projects"
       ],
-      "additional_source_url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-erhaller-1-1-miljoner-kronor-i-finansiering-for-projekt-inom-batteriteknik-5df4e0fc"
+      "sources": [
+        {
+          "url": "https://news.cision.com/se/smoltek-nanotech-holding-ab/r/smoltek-erhaller-1-1-miljoner-kronor-i-finansiering-for-projekt-inom-batteriteknik,c4429172",
+          "title": "Smoltek erhåller 1,1 miljoner kronor i finansiering för projekt inom batteriteknik",
+          "source": "Smoltek",
+          "language": "sv"
+        },
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-erhaller-1-1-miljoner-kronor-i-finansiering-for-projekt-inom-batteriteknik-5df4e0fc",
+          "title": "Smoltek erhåller 1,1 miljoner kronor i finansiering för projekt inom batteriteknik",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
     },
     {
       "date": "2026-11-25",
@@ -65,10 +110,48 @@
       "published_at": "2026-11-25 08:54:42",
       "editorial_verified": true,
       "match_titles": [
-        "smoltek nanotech holding ab smoltek hydrogen receives vinnova funding for stack testing with hyworx",
-        "smoltek nanotech holding ab smoltek hydrogen erhåller vinnova stöd för stacktest med hyworx"
+        "smoltek hydrogen erhåller vinnova stöd för stacktest med hyworx",
+        "smoltek hydrogen receives vinnova funding for stack testing with hyworx",
+        "smoltek nanotech holding ab smoltek hydrogen erhåller vinnova stöd för stacktest med hyworx",
+        "smoltek nanotech holding ab smoltek hydrogen receives vinnova funding for stack testing with hyworx"
       ],
-      "additional_source_url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-hydrogen-erhaller-vinnova-stod-for-stacktest-med-hyworx-e76aef0a"
+      "sources": [
+        {
+          "url": "https://news.cision.com/se/smoltek-nanotech-holding-ab/r/smoltek-hydrogen-erhaller-vinnova-stod-for-stacktest-med-hyworx,c4429012",
+          "title": "Smoltek Hydrogen erhåller Vinnova-stöd för stacktest med Hyworx",
+          "source": "Smoltek",
+          "language": "sv"
+        },
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-hydrogen-erhaller-vinnova-stod-for-stacktest-med-hyworx-e76aef0a",
+          "title": "Smoltek Hydrogen erhåller Vinnova-stöd för stacktest med Hyworx",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Smoltek presenterar på Aktiedagarna i Stockholm, onsdag 25 november",
+      "category": "Övrigt",
+      "source": "MFN · bolagets pressmeddelande",
+      "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-presenterar-pa-aktiedagarna-i-stockholm-onsdag-25-november-44ec29c2",
+      "verified": false,
+      "origin": "bolagsflöde",
+      "summary": "",
+      "published_at": "2026-11-24 15:08:16",
+      "match_titles": [
+        "smoltek presenterar på aktiedagarna i stockholm onsdag 25 november",
+        "smoltek presents at aktiedagarna in stockholm wednesday november 25"
+      ],
+      "sources": [
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-presenterar-pa-aktiedagarna-i-stockholm-onsdag-25-november-44ec29c2",
+          "title": "Smoltek presenterar på Aktiedagarna i Stockholm, onsdag 25 november",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
     },
     {
       "date": "2026-11-18",
@@ -82,10 +165,48 @@
       "published_at": "2026-11-18 08:30:56",
       "editorial_verified": true,
       "match_titles": [
+        "additional conversion of convertible loan in smoltek completed",
         "smoltek nanotech holding ab additional conversion of convertible loan in smoltek completed",
-        "smoltek nanotech holding ab ytterligare konvertering av konvertibelt lån i smoltek genomförd"
+        "smoltek nanotech holding ab ytterligare konvertering av konvertibelt lån i smoltek genomförd",
+        "ytterligare konvertering av konvertibelt lån i smoltek genomförd"
       ],
-      "additional_source_url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-ytterligare-konvertering-av-konvertibelt-lan-i-smoltek-genomford-fd4d6ce3"
+      "sources": [
+        {
+          "url": "https://news.cision.com/se/smoltek-nanotech-holding-ab/r/ytterligare-konvertering-av-konvertibelt-lan-i-smoltek-genomford,c4425096",
+          "title": "Ytterligare konvertering av konvertibelt lån i Smoltek genomförd",
+          "source": "Smoltek",
+          "language": "sv"
+        },
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-ytterligare-konvertering-av-konvertibelt-lan-i-smoltek-genomford-fd4d6ce3",
+          "title": "Ytterligare konvertering av konvertibelt lån i Smoltek genomförd",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "title": "Smolteks aktier parallellnoteras på Boerse Stuttgart den 2 december 2026",
+      "category": "Handel och notering",
+      "source": "MFN · bolagets pressmeddelande",
+      "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smolteks-aktier-parallellnoteras-pa-boerse-stuttgart-den-2-december-2026-26ad27c3",
+      "verified": false,
+      "origin": "bolagsflöde",
+      "summary": "",
+      "published_at": "2026-11-13 08:55:00",
+      "match_titles": [
+        "smoltek s shares to be dually listed on boerse stuttgart on december 2 2026",
+        "smolteks aktier parallellnoteras på boerse stuttgart den 2 december 2026"
+      ],
+      "sources": [
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smolteks-aktier-parallellnoteras-pa-boerse-stuttgart-den-2-december-2026-26ad27c3",
+          "title": "Smolteks aktier parallellnoteras på Boerse Stuttgart den 2 december 2026",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
     },
     {
       "date": "2026-11-10",
@@ -99,10 +220,63 @@
       "published_at": "2026-11-10 09:56:53",
       "editorial_verified": true,
       "match_titles": [
+        "smoltek and hyworx sign loi to validate low iridium electrodes in pem electrolyzer stacks",
         "smoltek nanotech holding ab smoltek and hyworx sign loi to validate low iridium electrodes in pem electrolyzer stacks",
-        "smoltek nanotech holding ab smoltek och hyworx tecknar loi för att validera elektroder med låg iridiumhalt i pem elektrolysörstackar"
+        "smoltek nanotech holding ab smoltek och hyworx tecknar loi för att validera elektroder med låg iridiumhalt i pem elektrolysörstackar",
+        "smoltek och hyworx tecknar loi för att validera elektroder med låg iridiumhalt i pem elektrolysörstackar"
       ],
-      "additional_source_url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-och-hyworx-tecknar-loi-for-att-validera-elektroder-med-lag-iridiumhalt-i-pem-elektrolysorstackar-b6c7bdb1"
+      "sources": [
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-och-hyworx-tecknar-loi-for-att-validera-elektroder-med-lag-iridiumhalt-i-pem-elektrolysorstackar-b6c7bdb1",
+          "title": "Smoltek och Hyworx tecknar LOI för att validera elektroder med låg iridiumhalt i PEM-elektrolysörstackar",
+          "source": "Smoltek",
+          "language": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Smolteks valberedning inför årsstämman 2027",
+      "category": "Övrigt",
+      "source": "MFN · bolagets pressmeddelande",
+      "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smolteks-valberedning-infor-arsstamman-2027-8adb5273",
+      "verified": false,
+      "origin": "bolagsflöde",
+      "summary": "",
+      "published_at": "2026-11-09 09:09:44",
+      "sources": [
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smolteks-valberedning-infor-arsstamman-2027-8adb5273",
+          "title": "Smolteks valberedning inför årsstämman 2027",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": ""
+        }
+      ],
+      "match_titles": [
+        "smolteks valberedning inför årsstämman 2027"
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Smoltek's Nomination Committee for the 2027 Annual General Meeting",
+      "category": "Övrigt",
+      "source": "MFN · bolagets pressmeddelande",
+      "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smolteks-nomination-committee-for-the-2027-annual-general-meeting-f5ec5dce",
+      "verified": false,
+      "origin": "bolagsflöde",
+      "summary": "",
+      "published_at": "2026-11-09 09:09:44",
+      "sources": [
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smolteks-nomination-committee-for-the-2027-annual-general-meeting-f5ec5dce",
+          "title": "Smoltek's Nomination Committee for the 2027 Annual General Meeting",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "en"
+        }
+      ],
+      "match_titles": [
+        "smoltek s nomination committee for the 2027 annual general meeting"
+      ]
     },
     {
       "date": "2026-11-05",
@@ -119,7 +293,20 @@
         "correction smoltek nanotech holding ab publ interim report q3 2026",
         "rättelse smoltek nanotech holding ab publ delårsrapport q3 2026"
       ],
-      "additional_source_url": "https://mfn.se/cis/a/smoltek-nanotech-holding/rattelse-smoltek-nanotech-holding-ab-publ-delarsrapport-q3-2026-dcce3883"
+      "sources": [
+        {
+          "url": "https://news.cision.com/se/smoltek-nanotech-holding-ab/r/rattelse--smoltek-nanotech-holding-ab--publ--delarsrapport-q3-2026,c4420646",
+          "title": "Rättelse: Smoltek Nanotech Holding AB (publ) delårsrapport Q3 2026",
+          "source": "Smoltek",
+          "language": "sv"
+        },
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/rattelse-smoltek-nanotech-holding-ab-publ-delarsrapport-q3-2026-dcce3883",
+          "title": "Rättelse: Smoltek Nanotech Holding AB (publ) delårsrapport Q3 2026",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
     },
     {
       "date": "2026-11-05",
@@ -133,10 +320,23 @@
       "published_at": "2026-11-05 11:14:14",
       "editorial_verified": true,
       "match_titles": [
-        "smoltek nanotech holding ab publ interim report q3 2026",
-        "smoltek nanotech holding ab publ delårsrapport q3 2026"
+        "smoltek nanotech holding ab publ delårsrapport q3 2026",
+        "smoltek nanotech holding ab publ interim report q3 2026"
       ],
-      "additional_source_url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-publ-delarsrapport-q3-2026-d72dda1b"
+      "sources": [
+        {
+          "url": "https://news.cision.com/se/smoltek-nanotech-holding-ab/r/smoltek-nanotech-holding-ab--publ--delarsrapport--q3-2026,c4420139",
+          "title": "Smoltek Nanotech Holding AB (publ), Delårsrapport, Q3 2026",
+          "source": "Smoltek",
+          "language": "sv"
+        },
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-publ-delarsrapport-q3-2026-d72dda1b",
+          "title": "Smoltek Nanotech Holding AB (publ), Delårsrapport, Q3 2026",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
     },
     {
       "date": "2026-10-26",
@@ -150,10 +350,157 @@
       "published_at": "2026-10-26 10:33:29",
       "editorial_verified": true,
       "match_titles": [
+        "smoltek handlas nu på nordic growth market ngm",
+        "smoltek nanotech holding ab smoltek handlas nu på nordic growth market ngm",
         "smoltek nanotech holding ab smoltek now traded on nordic growth market ngm",
-        "smoltek nanotech holding ab smoltek handlas nu på nordic growth market ngm"
+        "smoltek now traded on nordic growth market ngm"
       ],
-      "additional_source_url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-handlas-nu-pa-nordic-growth-market-ngm-46e88b32"
+      "sources": [
+        {
+          "url": "https://www.mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-handlas-nu-pa-nordic-growth-market-ngm-46e88b32",
+          "title": "Smoltek handlas nu på Nordic Growth Market (NGM)",
+          "source": "Smoltek",
+          "language": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "title": "Smoltek erhåller totalt 2 miljoner kronor i finansiering från Energimyndigheten",
+      "category": "Finansiering",
+      "source": "MFN · bolagets pressmeddelande",
+      "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-erhaller-totalt-2-miljoner-kronor-i-finansiering-fran-energimyndigheten-ed7920ea",
+      "verified": false,
+      "origin": "bolagsflöde",
+      "summary": "",
+      "published_at": "2026-10-23 08:55:00",
+      "match_titles": [
+        "smoltek erhåller totalt 2 miljoner kronor i finansiering från energimyndigheten",
+        "smoltek receives a total of sek 2 million in funding from the swedish energy agency"
+      ],
+      "sources": [
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-erhaller-totalt-2-miljoner-kronor-i-finansiering-fran-energimyndigheten-ed7920ea",
+          "title": "Smoltek erhåller totalt 2 miljoner kronor i finansiering från Energimyndigheten",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "title": "Smoltek har ansökt om avnotering från Spotlight Stock Market för listbyte till Nordic Growth Market",
+      "category": "Handel och notering",
+      "source": "MFN · bolagets pressmeddelande",
+      "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-har-ansokt-om-avnotering-fran-spotlight-stock-market-for-listbyte-till-nordic-growth-market-8628d384",
+      "verified": false,
+      "origin": "bolagsflöde",
+      "summary": "",
+      "published_at": "2026-10-21 12:42:08",
+      "match_titles": [
+        "smoltek har ansökt om avnotering från spotlight stock market för listbyte till nordic growth market",
+        "smoltek has applied for delisting from spotlight stock market to switch to nordic growth market"
+      ],
+      "sources": [
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-har-ansokt-om-avnotering-fran-spotlight-stock-market-for-listbyte-till-nordic-growth-market-8628d384",
+          "title": "Smoltek har ansökt om avnotering från Spotlight Stock Market för listbyte till Nordic Growth Market",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "title": "Smoltek stärker kommersialisering inom halvledarverksamheten med Philip Lessner - tidigare teknisk direktör på Yageo Group",
+      "category": "Övrigt",
+      "source": "MFN · bolagets pressmeddelande",
+      "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-starker-kommersialisering-inom-halvledarverksamheten-med-philip-lessner-tidigare-teknisk-direktor-pa-yageo-group-5f44a844",
+      "verified": false,
+      "origin": "bolagsflöde",
+      "summary": "",
+      "published_at": "2026-10-20 08:55:00",
+      "match_titles": [
+        "smoltek strengthens semiconductor commercialization with former yageo cto philip lessner",
+        "smoltek stärker kommersialisering inom halvledarverksamheten med philip lessner tidigare teknisk direktör på yageo group"
+      ],
+      "sources": [
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-starker-kommersialisering-inom-halvledarverksamheten-med-philip-lessner-tidigare-teknisk-direktor-pa-yageo-group-5f44a844",
+          "title": "Smoltek stärker kommersialisering inom halvledarverksamheten med Philip Lessner - tidigare teknisk direktör på Yageo Group",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "title": "Smoltek stärker kommersialiseringen inom vätgasverksamheten med Maria Persson Gulda",
+      "category": "Övrigt",
+      "source": "MFN · bolagets pressmeddelande",
+      "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-starker-kommersialiseringen-inom-vatgasverksamheten-med-maria-persson-gulda-0fd9416f",
+      "verified": false,
+      "origin": "bolagsflöde",
+      "summary": "",
+      "published_at": "2026-10-12 10:20:34",
+      "match_titles": [
+        "smoltek strengthens commercialization within its hydrogen business with maria persson gulda",
+        "smoltek stärker kommersialiseringen inom vätgasverksamheten med maria persson gulda"
+      ],
+      "sources": [
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-starker-kommersialiseringen-inom-vatgasverksamheten-med-maria-persson-gulda-0fd9416f",
+          "title": "Smoltek stärker kommersialiseringen inom vätgasverksamheten med Maria Persson Gulda",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "title": "Smoltek har erhållit villkorat godkännande för notering på Nordic Growth Market",
+      "category": "Övrigt",
+      "source": "MFN · bolagets pressmeddelande",
+      "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-har-erhallit-villkorat-godkannande-for-notering-pa-nordic-growth-market-97887015",
+      "verified": false,
+      "origin": "bolagsflöde",
+      "summary": "",
+      "published_at": "2026-10-08 14:45:00",
+      "match_titles": [
+        "smoltek har erhållit villkorat godkännande för notering på nordic growth market",
+        "smoltek has received conditional approval for listing on nordic growth market"
+      ],
+      "sources": [
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-nanotech-holding-ab-smoltek-har-erhallit-villkorat-godkannande-for-notering-pa-nordic-growth-market-97887015",
+          "title": "Smoltek har erhållit villkorat godkännande för notering på Nordic Growth Market",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "title": "Smoltek ansöker om listbyte till Nordic Growth Market - NGM",
+      "category": "Handel och notering",
+      "source": "MFN · bolagets pressmeddelande",
+      "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-ansoker-om-listbyte-till-nordic-growth-market-ngm-c08ad15f",
+      "verified": false,
+      "origin": "bolagsflöde",
+      "summary": "",
+      "published_at": "2026-10-07 14:47:59",
+      "match_titles": [
+        "smoltek ansöker om listbyte till nordic growth market ngm",
+        "smoltek applies for listing change to nordic growth market ngm"
+      ],
+      "sources": [
+        {
+          "url": "https://mfn.se/cis/a/smoltek-nanotech-holding/smoltek-ansoker-om-listbyte-till-nordic-growth-market-ngm-c08ad15f",
+          "title": "Smoltek ansöker om listbyte till Nordic Growth Market - NGM",
+          "source": "MFN · bolagets pressmeddelande",
+          "language": "sv"
+        }
+      ]
     }
   ]
 }
