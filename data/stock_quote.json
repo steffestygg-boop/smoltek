@@ -1,9 +1,7 @@
 {
-  "price": 1.24,
-  "price_date": "2026-12-08",
-  "quote_time": "2026-12-08T17:04:00+01:00",
+  "price": 1.245,
+  "price_date": "2026-12-09",
+  "quote_time": "2026-12-09T09:50:00+01:00",
   "source": "TradingView / NGM",
-  "baseline_date": "2026-12-01",
-  "baseline": 1.48,
   "source_url": "https://stockanalysis.com/quote/ngm/SMOL/history/"
 }
